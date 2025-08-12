@@ -1,0 +1,111 @@
+Code_Produit;Nom_Produit;Categorie_Produit;Pv_Unitaire_HT;Cout_Revient_HT
+"2601";"6.00 X 16 TT FARM1 8PR";"Agraire";164420;164
+"2604";"7.50 X 16 TT FARM1 8PR";"Agraire";216759;217
+"2608";"7.50 X 18 TT FARM2 8PR";"Agraire";247701;248
+"2609";"6.50 X 20 TT FARM1 8PR";"Agraire";217947;218
+"2610";"7.50 X 20 TT FARM1 8PR";"Agraire";262572;263
+"2209";"7.50 X 16 TT SABLE 12 PR";"Camionette Diagonal";310481;310
+"2301";"7.50 X 20 TT T600 12PR";"Camionette Diagonal";485653;486
+"1301";"175 R14 C TL PRIMA";"Camionette Radial";96393;96
+"1302";"185 R14 C TL DV82 8PR";"Camionette Radial";110172;110
+"1303";"195 R14 C TL DV82";"Camionette Radial";117790;118
+"1304";"185 R15 C TT DV82";"Camionette Radial";114010;114
+"1305";"205/75 R14 C TL DV82";"Camionette Radial";123154;123
+"1309";"185 R14 C TL DV82 6PR";"Camionette Radial";106928;107
+"1312";"185 R15 C TL DV82";"Camionette Radial";114010;114
+"1313";"195/75 R16 C TL PRIMA";"Camionette Radial";138164;138
+"1314";"225/75 R16 TL DV82";"Camionette Radial";163519;164
+"1315";"215/70 R15 C TL DV82";"Camionette Radial";134293;134
+"1316";"195 R15 C TL DV82";"Camionette Radial";125433;125
+"1317";"195 R15 C TL DRIVER";"Camionette Radial";120051;120
+"1350";"195/70 R15 C TL DV82";"Camionette Radial";118370;118
+"1351";"225/70 R15 C TL DV82";"Camionette Radial";146186;146
+"1352";"215/75 R16 C TL PRIMA";"Camionette Radial";157175;157
+"1535";"11.00 R 20 TL COMPACTEUR";"Génie Civil & Ind";629503;630
+"2401";"13.00 X 24 TT D&G 12PR";"Génie Civil & Ind";1030328;1030
+"2402";"13.00 X 24 TL D&G 12PR";"Génie Civil & Ind";1017409;1017
+"2403";"17.5 X 25 TT RB 16PR";"Génie Civil & Ind";1550796;1551
+"2404";"17.5 X 25 TL RB 16PR";"Génie Civil & Ind";1564043;1564
+"2407";"20.5 X 25 TT RB 16PR";"Génie Civil & Ind";2756586;2757
+"2408";"23.5 X 25 TT RB 20PR";"Génie Civil & Ind";4064285;4064
+"2409";"20.5 X 25 TL RB 16PR";"Génie Civil & Ind";2804222;2804
+"2410";"23.5 X 25 TL RB 20PR";"Génie Civil & Ind";4099680;4100
+"2411";"16.9 X 28 TT SUP IND 12PR";"Génie Civil & Ind";1097714;1098
+"2412";"16.9 X 28 TL SUP IND 12PR";"Génie Civil & Ind";1159523;1160
+"1536";"315/70 R22.5 TL LION";"Poids Lourd All-Steel";632865;633
+"1537";"315/70 R22.5 TL AFRICA";"Poids Lourd All-Steel";617999;618
+"1538";"315/80 R22.5 TL CARRIERE MINE D";"Poids Lourd All-Steel";760252;760
+"1539";"315/80 R22.5 TL CARRIERE MINE TR";"Poids Lourd All-Steel";711021;711
+"1510";"295/80 R22.5 TL CARTAGO";"Poids Lourd All-Steel";578336;578
+"1511";"295/80 R22.5 TL LION";"Poids Lourd All-Steel";607661;608
+"1512";"12 R22.5 TL CARTAGO";"Poids Lourd All-Steel";612338;612
+"1513";"13 R22.5 TL CARTAGO";"Poids Lourd All-Steel";660483;660
+"1514";"11 R22.5 TL CARTAGO";"Poids Lourd All-Steel";550897;551
+"1515";"11 R22.5 TL LION";"Poids Lourd All-Steel";572851;573
+"1516";"315/80 R22.5 TL CARTAGO";"Poids Lourd All-Steel";648278;648
+"1517";"12 R22.5 TL LION";"Poids Lourd All-Steel";628580;629
+"1518";"315/80 R22.5 TL LION";"Poids Lourd All-Steel";650730;651
+"1520";"12.00 R20 TT CARTAGO";"Poids Lourd All-Steel";650459;650
+"1522";"12.00 R20 TT OASIS";"Poids Lourd All-Steel";656724;657
+"1524";"12.00 R24 TT OASIS";"Poids Lourd All-Steel";736960;737
+"1526";"13 R 22.5 TL LION";"Poids Lourd All-Steel";668399;668
+"1527";"12 R22.5 TL OASIS";"Poids Lourd All-Steel";617554;618
+"1528";"13 R 22.5 TL OASIS";"Poids Lourd All-Steel";668565;669
+"1529";"315/80 R22.5 TL OASIS";"Poids Lourd All-Steel";633536;634
+"1530";"10 R22.5 TL CARTAGO";"Poids Lourd All-Steel";498293;498
+"1531";"10 R22.5 TL OASIS";"Poids Lourd All-Steel";497256;497
+"1532";"13 R22.5 TL ATR";"Poids Lourd All-Steel";673107;673
+"1533";"385/65 R22.5 TL OASIS";"Poids Lourd All-Steel";727276;727
+"1534";"275/70 R22.5 TL MEDINA";"Poids Lourd All-Steel";525022;525
+"1501";"8.25 R20 TT SN66";"Poids Lourd Ceinturé";369483;369
+"1502";"9.00 R20 TT SN66";"Poids Lourd Ceinturé";472686;473
+"1503";"10.00 R20 TT SN66";"Poids Lourd Ceinturé";574056;574
+"1504";"11.00 R20 TT SN66";"Poids Lourd Ceinturé";641266;641
+"1505";"12.00 R20 TT SN66";"Poids Lourd Ceinturé";710297;710
+"1506";"12.00 R20 TT AT89";"Poids Lourd Ceinturé";738424;738
+"1140";"195/50 R15 TL CORONA";"Tourisme serie 50";74289;74
+"1155";"195/55 R16 TL CORONA";"Tourisme serie 55";82850;83
+"1156";"205/55 R16 TL PALMA";"Tourisme serie 55";94957;95
+"1157";"215/55 R16 TL PALMA";"Tourisme serie 55";99845;100
+"1160";"185/60 R15 TL CORONA";"Tourisme serie 60";80476;80
+"1161";"205/60 R16 TL CORONA";"Tourisme serie 60";95896;96
+"1104";"175/65 R14 TL SCV";"Tourisme serie 65";77326;77
+"1106";"185/65 R14 TL SCV";"Tourisme serie 65";81877;82
+"1110";"185/65 R15 TL SCV";"Tourisme serie 65";88031;88
+"1111";"185/65 R15 TL CORONA";"Tourisme serie 65";85937;86
+"1112";"195/65 R15 TL SCV";"Tourisme serie 65";99698;100
+"1114";"205/65 R15 TL SCV";"Tourisme serie 65";102123;102
+"1116";"175/65 R15 TL CORONA";"Tourisme serie 65";82314;82
+"1214";"185/70 R14 TL SCV";"Tourisme serie 70";86064;86
+"1216";"175/70 R13 TL ATLAS";"Tourisme serie 70";71747;72
+"1218";"175/70 R14 TL ATLAS";"Tourisme serie 70";77815;78
+"1220";"165/70 R13 TL ATLAS";"Tourisme serie 70";68140;68
+"1222";"155/70 R13 TL ATLAS";"Tourisme serie 70";62489;62
+"1224";"145/70 R13 TL ATLAS";"Tourisme serie 70";55764;56
+"1226";"195/70 R14 TL SCV";"Tourisme serie 70";94729;95
+"1230";"165/70 R14 TL ATLAS";"Tourisme serie 70";71673;72
+"1231";"245/70 R16 TL COBRA";"Tourisme serie 70";155951;156
+"1232";"235/70 R16 TL COBRA";"Tourisme serie 70";136254;136
+"1001";"135 R13 TL P4";"Tourisme serie 80";50012;50
+"1003";"145 R13 TL P4";"Tourisme serie 80";55902;56
+"1005";"155 R13 TL P4";"Tourisme serie 80";62199;62
+"1017";"135 R15 TL P4";"Tourisme serie 80";55577;56
+"1019";"165 R15 TL P4";"Tourisme serie 80";73494;73
+"1052";"205/80 R16 XL TL SAFARI+";"Tourisme serie 80";127951;128
+"2701";"12.4 X 24 TT TRACTOR 8PR";"Tracteur Arrière";522733;523
+"2702";"14.9 X 24 TT TRACTOR 8PR";"Tracteur Arrière";789841;790
+"2703";"12.4 X 28 TT STT 8PR";"Tracteur Arrière";627349;627
+"2704";"13.6 X 28 TT STC 8PR";"Tracteur Arrière";737844;738
+"2705";"14.9 X 28 TT STT 8PR";"Tracteur Arrière";887025;887
+"2706";"16.9 X 28 TT STT 8PR";"Tracteur Arrière";1002879;1003
+"2711";"16.9 X 34 TT CHAMPION 8PR";"Tracteur Arrière";978126;978
+"2714";"18.4 X 30 TT AGRI21 12PR";"Tracteur Arrière";1177358;1177
+"2716";"16.9 X 30 TT AGRI21 12PR";"Tracteur Arrière";1009010;1009
+"2718";"18.4 X 30 TT AGRI21 14PR";"Tracteur Arrière";1197994;1198
+"1402";"6.50 R16 C TL/TT SN66";"Transport Léger";138994;139
+"1405";"7.00 R16 C TL/TT SN66";"Transport Léger";185438;185
+"1406";"7.50 R16 C TL/TT SN66";"Transport Léger";194254;194
+"1407";"600  R16 C TL/TT SN66";"Transport Léger";138994;139
+"2502";"7.50 X 16 TT UA ST  8PR";"Usage Agraire";266222;266
+"2503";"8.25 X 15 TT SM4 12PR";"Usage Agraire";307738;308
+"2504";"9.00 X 16 TT SM4 12PR";"Usage Agraire";378835;379
